@@ -1,32 +1,24 @@
-Hey, I'm Bekam Bayizar 👋
+# Hey, I'm Bekam Bayizar 👋
 
-Software Engineer | Full-Stack Developer | Backend Developer
+### Software Engineer | Full-Stack Developer
 
-I'm passionate about building useful digital products, solving real-world problems, and exploring technologies that create meaningful impact.
+I'm passionate about building useful digital products, solving real-world problems, and exploring technology.
 
-- 🔭 Currently building practical web applications and backend projects.
-- 👨‍💻 Explore my work: "GitHub Repositories" (https://github.com/bekambx-3b?tab=repositories)
+- 🔭 Currently working on practical web development projects.
+- 👨‍💻 My projects: [GitHub Repositories](https://github.com/bekambx-3b?tab=repositories)
 - 🌱 Currently deepening my knowledge of the MERN Stack, Python, and FastAPI.
-- 💻 Interested in backend development, RESTful APIs, and AI integration.
 - 💬 Ask me about JavaScript, React, Node.js, MongoDB, Python, and FastAPI.
+- 🧪 API Testing: Postman and Thunder Client.
 - 📍 Ethiopia
-- 🌐 Portfolio: "My Portfolio" (https://bekam-mern-portfolio.vercel.app/)
+- 🌐 Portfolio: [bekam-mern-portfolio.vercel.app](https://bekam-mern-portfolio.vercel.app/)
 
-Languages and Tools
-
-Languages & Backend
+### Languages and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,fastapi" />
-</p>Frontend & Database
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,python,fastapi,postman,git,github,vscode" />
+</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,mongodb" />
-</p>Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>Connect with me
+### Connect with me
 
 <p>
   <a href="https://www.linkedin.com/in/bekam-3bx">
@@ -35,6 +27,8 @@ Languages & Backend
   <a href="https://github.com/bekambx-3b">
     <img src="https://img.shields.io/badge/GitHub-BekamBx-black?style=flat&logo=github" />
   </a>
-</p>---
+</p>
+
+---
 
 Think. Build. Solve. Improve.
