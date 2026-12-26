@@ -1,4 +1,4 @@
-change only the portfolio link only  :# Hey, I'm Bekam Bayizar 👋
+# Hey, I'm Bekam Bayizar 👋
 
 ### Software Engineer | Full-Stack Developer
 
@@ -31,4 +31,4 @@ I'm passionate about building useful digital products, solving real-world proble
 
 ---
 
-Think. Build. Solve. Improve.
+Think. Build. Solve. Improve ይቀጥላል...
